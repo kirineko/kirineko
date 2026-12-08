@@ -11,15 +11,11 @@
 
 ### 🚀 开源项目
 
-<div align="center">
-
-| 🐱 **neko-harness** | 📄 **Doc Agent** | 🌊 **Deepy** |
-|:---:|:---:|:---:|
-| ![Stars](https://img.shields.io/github/stars/kirineko/neko-harness?style=flat-square&logo=github&color=yellow) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | ![Stars](https://img.shields.io/github/stars/kirineko/doc_agent?style=flat-square&logo=github&color=yellow) ![Rust](https://img.shields.io/badge/Rust-DEA584?style=flat-square&logo=rust&logoColor=white) | ![Stars](https://img.shields.io/github/stars/kirineko/deepy?style=flat-square&logo=github&color=yellow) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| 桌面 · 终端 · 浏览器 · 手机<br>通用的本地 AI 编程助手 | 本地办公文档 AI 助手<br>对话处理 Word / Excel / PPT / PDF | 终端原生编程 Agent<br>DeepSeek 优先 |
-| [官网](https://kirineko.github.io/neko-harness/) · [GitHub](https://github.com/kirineko/neko-harness) | [教程](https://docs.kirineko.tech/) · [GitHub](https://github.com/kirineko/doc_agent) | [安装](https://deepy.kirineko.tech/) · [主页](https://kirineko.github.io/deepy/) · [GitHub](https://github.com/kirineko/deepy) |
-
-</div>
+| 项目 | 简介 | 语言 |
+|------|------|------|
+| [neko-harness](https://github.com/kirineko/neko-harness) | 桌面、终端、浏览器、手机通用的本地 AI 编程助手<br>🔗 [官网与下载](https://kirineko.github.io/neko-harness/) | TypeScript |
+| [Doc Agent](https://github.com/kirineko/doc_agent) | 本地办公文档 AI 助手，对话处理 Word / Excel / PPT / PDF<br>🔗 [使用教程](https://docs.kirineko.tech/) | Rust |
+| [Deepy](https://github.com/kirineko/deepy) | 终端原生编程 Agent，DeepSeek 优先<br>🔗 [安装](https://deepy.kirineko.tech/) · [主页](https://kirineko.github.io/deepy/) | Python |
 
 ---
 
