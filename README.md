@@ -11,11 +11,11 @@
 
 ### 🚀 开源项目
 
-| 项目 | 简介 | 语言 |
-|------|------|------|
-| [neko-harness](https://github.com/kirineko/neko-harness) | 桌面、终端、浏览器、手机通用的本地 AI 编程助手<br>🔗 [官网与下载](https://kirineko.github.io/neko-harness/) | TypeScript |
-| [Doc Agent](https://github.com/kirineko/doc_agent) | 本地办公文档 AI 助手，对话处理 Word / Excel / PPT / PDF<br>🔗 [使用教程](https://docs.kirineko.tech/) | Rust |
-| [Deepy](https://github.com/kirineko/deepy) | 终端原生编程 Agent，DeepSeek 优先<br>🔗 [安装](https://deepy.kirineko.tech/) · [主页](https://kirineko.github.io/deepy/) | Python |
+| 项目 | 简介 | 语言 | 网站 |
+|------|------|------|------|
+| [neko-harness](https://github.com/kirineko/neko-harness) | 桌面、终端、浏览器、手机通用的本地 AI 编程助手 | TypeScript | [官网与下载](https://kirineko.github.io/neko-harness/) |
+| [Doc Agent](https://github.com/kirineko/doc_agent) | 本地办公文档 AI 助手，对话处理 Word / Excel / PPT / PDF | Rust | [使用教程](https://docs.kirineko.tech/) |
+| [Deepy](https://github.com/kirineko/deepy) | 终端原生编程 Agent，DeepSeek 优先 | Python | [安装](https://deepy.kirineko.tech/) · [主页](https://kirineko.github.io/deepy/) |
 
 ---
 
